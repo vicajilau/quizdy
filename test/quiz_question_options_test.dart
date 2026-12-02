@@ -13,7 +13,9 @@
 // You should have received a copy of the GNU General Public License
 // along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:quizdy/data/repositories/ai/ai_repository_factory.dart';
@@ -26,7 +28,7 @@ import 'package:quizdy/data/repositories/srs/srs_repository.dart';
 import 'package:quizdy/presentation/screens/quiz_execution/quiz_question_options.dart';
 import 'package:quizdy/presentation/screens/quiz_execution/widgets/question_option_tile.dart';
 import 'package:quizdy/core/l10n/app_localizations.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:quizdy/domain/models/quiz/quiz_config.dart';
 
 import 'helpers/test_service_locator.dart';

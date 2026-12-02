@@ -17,7 +17,7 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:platform_detail/platform_detail.dart';
 import 'package:quizdy/data/services/pdf_export_generator.dart';
 import 'package:quizdy/data/services/pdf_viewer_dialog.dart';

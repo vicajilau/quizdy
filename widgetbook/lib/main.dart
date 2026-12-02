@@ -13,7 +13,7 @@
 // You should have received a copy of the GNU General Public License
 // along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:quizdy/core/l10n/app_localizations.dart';
 import 'package:quizdy/core/theme/app_theme.dart';
 import 'package:widgetbook/widgetbook.dart';
@@ -39,7 +39,7 @@ class QuizdyWidgetbookApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Widgetbook.material(
+    return Widgetbook(
       appBuilder: (context, child) => MaterialApp(
         debugShowCheckedModeBanner: false,
         theme: AppTheme.lightTheme,
@@ -53,7 +53,9 @@ class QuizdyWidgetbookApp extends StatelessWidget {
         ),
       ),
       addons: [
-        MaterialThemeAddon(
+        ThemeAddon<ThemeData>(
+          themeBuilder: (context, theme, child) =>
+              Theme(data: theme, child: child),
           themes: [
             WidgetbookTheme(name: 'Light', data: AppTheme.lightTheme),
             WidgetbookTheme(name: 'Dark', data: AppTheme.darkTheme),
